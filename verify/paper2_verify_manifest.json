@@ -1,0 +1,336 @@
+{
+ "schema": "paper2_verify_manifest_v1",
+ "generated_at": "2026-12-31T22:59:09",
+ "python": "3.14.7",
+ "verifier_count": 8,
+ "all_passed": true,
+ "failure_count": 0,
+ "elapsed_seconds_total": 74.911,
+ "verifiers": [
+  {
+   "script": "r4/w4_chief_redteam_s1.py",
+   "description": "S1 dominance cone replay and independent leaf cover",
+   "present": true,
+   "sha256": "080d61eeb6eaf1c89b3c2bd52286a4b39657d47122c87a666d6f423f15dd20ad",
+   "exit_code": 0,
+   "elapsed_seconds": 2.953,
+   "passed": true,
+   "timed_out": false,
+   "stdout": {
+    "stdout_line_count": 1,
+    "first_line_preview": "{\"S1_replay\":{\"small\":{\"u_le\":\"1/16\",\"delta_over_u_le\":\"1/4\",\"chi_over_u_le\":\"512/1815\",\"q_over_u_lt\":\"6/5\"},\"cover\":{\"stats\":{\"mass\":0,\"wedge\":37,\"survive\":414},\"max_depth\":13,\"total_width\":\"7/16\"},\"symbolic\":true,\"matrix\":[[\"17/18\",\"1/3\",\"1/3\",\"B\",\"18/19\",\"3/19\",\"3/19\"],[\"19/20\",\"2/5\",\"1/5\",\"A\",\"1",
+    "last_line_preview": "{\"S1_replay\":{\"small\":{\"u_le\":\"1/16\",\"delta_over_u_le\":\"1/4\",\"chi_over_u_le\":\"512/1815\",\"q_over_u_lt\":\"6/5\"},\"cover\":{\"stats\":{\"mass\":0,\"wedge\":37,\"survive\":414},\"max_depth\":13,\"total_width\":\"7/16\"},\"symbolic\":true,\"matrix\":[[\"17/18\",\"1/3\",\"1/3\",\"B\",\"18/19\",\"3/19\",\"3/19\"],[\"19/20\",\"2/5\",\"1/5\",\"A\",\"1",
+    "json_line_count": 1,
+    "json_top_level_keys": [
+     [
+      "S1_replay",
+      "independent_cover",
+      "algebra",
+      "ordered_segment_controls",
+      "exception_controls",
+      "complex"
+     ]
+    ],
+    "notable_fields": {},
+    "key_verified_output_lines": [
+     "algebra=PASS",
+     "complex=PASS"
+    ]
+   },
+   "stderr_tail": ""
+  },
+  {
+   "script": "r4/w4_s2_edges_check.py",
+   "description": "S2 edge audit, cone C=6 checks and r3 chief replay",
+   "present": true,
+   "sha256": "983e884ba94e7f88d285a3c230ec54b5b61dd8108e735a2e884ec16a2229f5e4",
+   "exit_code": 0,
+   "elapsed_seconds": 6.819,
+   "passed": true,
+   "timed_out": false,
+   "stdout": {
+    "stdout_line_count": 1,
+    "first_line_preview": "{\"algebra\":{\"PD\":6,\"completion\":\"PASS\",\"corners\":\"PASS\",\"pseudo_ratio\":\"498676998003/988032024004\"},\"chief_C6\":{\"small\":[350,231,18552],\"large\":[1680000,332366,120212],\"ellmax\":\"410732227734400169029033/2055912919447462798523848\"},\"one_column_Q_nonnegative\":{\"step\":200,\"visited\":76566,\"active\":66566",
+    "last_line_preview": "{\"algebra\":{\"PD\":6,\"completion\":\"PASS\",\"corners\":\"PASS\",\"pseudo_ratio\":\"498676998003/988032024004\"},\"chief_C6\":{\"small\":[350,231,18552],\"large\":[1680000,332366,120212],\"ellmax\":\"410732227734400169029033/2055912919447462798523848\"},\"one_column_Q_nonnegative\":{\"step\":200,\"visited\":76566,\"active\":66566",
+    "json_line_count": 1,
+    "json_top_level_keys": [
+     [
+      "algebra",
+      "chief_C6",
+      "one_column_Q_nonnegative",
+      "one_column_Q_negative",
+      "PD",
+      "edge1_tip",
+      "edge2_tip",
+      "edge2_residual_x",
+      "result"
+     ]
+    ],
+    "notable_fields": {},
+    "key_verified_output_lines": [
+     "algebra.completion=PASS",
+     "algebra.corners=PASS",
+     "result=PASS"
+    ]
+   },
+   "stderr_tail": ""
+  },
+  {
+   "script": "r4/w4_s1_b_branch_check.py",
+   "description": "S1 b-branch exact integer branch checker",
+   "present": true,
+   "sha256": "8b42a9f7eea00bd3c755940a389d828ea50d8b81fa8860c725a0d38a64c18759",
+   "exit_code": 0,
+   "elapsed_seconds": 2.673,
+   "passed": true,
+   "timed_out": false,
+   "stdout": {
+    "stdout_line_count": 1,
+    "first_line_preview": "{\"grid\":1000000000000,\"algebra\":\"PASS\",\"anchor\":{\"counts\":{\"alpha\":213,\"j\":1120,\"g1\":875,\"gap\":31},\"depth\":24},\"edge_eta\":{\"counts\":{\"alpha\":4,\"eta\":12},\"depth\":5},\"edge_anchor\":{\"counts\":{\"alpha\":2,\"j\":3,\"gap\":5},\"depth\":4},\"multi\":{\"counts\":{\"mass\":5,\"match\":2271,\"anchor\":631},\"depth\":21},\"single\"",
+    "last_line_preview": "{\"grid\":1000000000000,\"algebra\":\"PASS\",\"anchor\":{\"counts\":{\"alpha\":213,\"j\":1120,\"g1\":875,\"gap\":31},\"depth\":24},\"edge_eta\":{\"counts\":{\"alpha\":4,\"eta\":12},\"depth\":5},\"edge_anchor\":{\"counts\":{\"alpha\":2,\"j\":3,\"gap\":5},\"depth\":4},\"multi\":{\"counts\":{\"mass\":5,\"match\":2271,\"anchor\":631},\"depth\":21},\"single\"",
+    "json_line_count": 1,
+    "json_top_level_keys": [
+     [
+      "grid",
+      "algebra",
+      "anchor",
+      "edge_eta",
+      "edge_anchor",
+      "multi",
+      "single"
+     ]
+    ],
+    "notable_fields": {},
+    "key_verified_output_lines": [
+     "algebra=PASS"
+    ]
+   },
+   "stderr_tail": ""
+  },
+  {
+   "script": "r4/w4_s2_redteam_s1_b.py",
+   "description": "S2 red team of the S1 b-branch and edge residual reports",
+   "present": true,
+   "sha256": "4f6a78969ad25a0743cc719c822dbef913d58b2e194f95f710c36164922070e4",
+   "exit_code": 0,
+   "elapsed_seconds": 14.716,
+   "passed": true,
+   "timed_out": false,
+   "stdout": {
+    "stdout_line_count": 1,
+    "first_line_preview": "{\"replay\":{\"s1_sha\":\"8b42a9f7eea00bd3c755940a389d828ea50d8b81fa8860c725a0d38a64c18759\",\"s1_result\":{\"grid\":1000000000000,\"algebra\":\"PASS\",\"anchor\":{\"counts\":{\"alpha\":213,\"j\":1120,\"g1\":875,\"gap\":31},\"depth\":24},\"edge_eta\":{\"counts\":{\"alpha\":4,\"eta\":12},\"depth\":5},\"edge_anchor\":{\"counts\":{\"alpha\":2,\"j",
+    "last_line_preview": "{\"replay\":{\"s1_sha\":\"8b42a9f7eea00bd3c755940a389d828ea50d8b81fa8860c725a0d38a64c18759\",\"s1_result\":{\"grid\":1000000000000,\"algebra\":\"PASS\",\"anchor\":{\"counts\":{\"alpha\":213,\"j\":1120,\"g1\":875,\"gap\":31},\"depth\":24},\"edge_eta\":{\"counts\":{\"alpha\":4,\"eta\":12},\"depth\":5},\"edge_anchor\":{\"counts\":{\"alpha\":2,\"j",
+    "json_line_count": 1,
+    "json_top_level_keys": [
+     [
+      "replay",
+      "cover",
+      "algebra",
+      "complex"
+     ]
+    ],
+    "notable_fields": {},
+    "key_verified_output_lines": [
+     "replay.s1_result.algebra=PASS",
+     "replay.s2_result=PASS"
+    ]
+   },
+   "stderr_tail": ""
+  },
+  {
+   "script": "r4/w4_chief_redteam_s2_edges.py",
+   "description": "Chief red team of the S2 edges with standalone replays",
+   "present": true,
+   "sha256": "9382b4d3cd3124d1795401324e0393a3c83b5823b8ab529fd771f00782faeffc",
+   "exit_code": 0,
+   "elapsed_seconds": 12.061,
+   "passed": true,
+   "timed_out": false,
+   "stdout": {
+    "stdout_line_count": 1,
+    "first_line_preview": "{\"identities\":{\"identities\":\"PASS\",\"corner\":\"PASS\",\"pseudo_ratio\":\"498676998003/988032024004\"},\"pd\":{\"large_leaves\":[26,16],\"pd_checks\":133,\"complete_large_tests\":126,\"e1\":16,\"e2\":[[9,3,3,5,3,4,6],[28,11,16,20,11,16]]},\"plus\":{\"depth\":14,\"leaves\":{\"monge\":706,\"hs\":223,\"w\":124},\"ell_upper_noncorners\"",
+    "last_line_preview": "{\"identities\":{\"identities\":\"PASS\",\"corner\":\"PASS\",\"pseudo_ratio\":\"498676998003/988032024004\"},\"pd\":{\"large_leaves\":[26,16],\"pd_checks\":133,\"complete_large_tests\":126,\"e1\":16,\"e2\":[[9,3,3,5,3,4,6],[28,11,16,20,11,16]]},\"plus\":{\"depth\":14,\"leaves\":{\"monge\":706,\"hs\":223,\"w\":124},\"ell_upper_noncorners\"",
+    "json_line_count": 1,
+    "json_top_level_keys": [
+     [
+      "identities",
+      "pd",
+      "plus",
+      "minus",
+      "M_patch",
+      "complex",
+      "S2",
+      "S1"
+     ]
+    ],
+    "notable_fields": {},
+    "key_verified_output_lines": [
+     "identities.identities=PASS",
+     "identities.corner=PASS",
+     "S2.results.algebra.completion=PASS",
+     "S2.results.algebra.corners=PASS",
+     "S2.results.result=PASS",
+     "S1.results.algebra=PASS"
+    ]
+   },
+   "stderr_tail": ""
+  },
+  {
+   "script": "r5/w5_chief_r4_redteam.py",
+   "description": "W5 chief audit of W4 with r4 relays and rank4 replay",
+   "present": true,
+   "sha256": "692a06a85fe60266a8a5f3f76f1f36cb6b75ba2e8e31b4ba2c32b5c3335f939f",
+   "exit_code": 0,
+   "elapsed_seconds": 30.624,
+   "passed": true,
+   "timed_out": false,
+   "stdout": {
+    "stdout_line_count": 1,
+    "first_line_preview": "{\"seams\":{\"identities\":\"PASS\",\"segment_tests\":1500,\"endpoint_truth_table\":45},\"scalar\":{\"cubic\":[\"1585043243313016861351/1000000000000000000000\",\"198130405414127107669/125000000000000000000\"],\"two_active_slack_lower\":\"94305184056492297159393148595955313569070009391690992491839/3803062183846820538388",
+    "last_line_preview": "{\"seams\":{\"identities\":\"PASS\",\"segment_tests\":1500,\"endpoint_truth_table\":45},\"scalar\":{\"cubic\":[\"1585043243313016861351/1000000000000000000000\",\"198130405414127107669/125000000000000000000\"],\"two_active_slack_lower\":\"94305184056492297159393148595955313569070009391690992491839/3803062183846820538388",
+    "json_line_count": 1,
+    "json_top_level_keys": [
+     [
+      "seams",
+      "scalar",
+      "chart",
+      "primal_stress",
+      "replay",
+      "relays"
+     ]
+    ],
+    "notable_fields": {},
+    "key_verified_output_lines": [
+     "seams.identities=PASS",
+     "scalar.all_identities=PASS",
+     "replay.exact=<dict>",
+     "replay.exact.exact='PASS'",
+     "replay.exact.delta4=0",
+     "replay.exact.leak5='7/2'",
+     "replay.numeric_K4=1.5850432433130166",
+     "replay.stress.sign_lift_cases=2400"
+    ]
+   },
+   "stderr_tail": ""
+  },
+  {
+   "script": "r5/w5_chief_redteam_s1_r4.py",
+   "description": "W5 red team of the S1 rank4 anchor",
+   "present": true,
+   "sha256": "783597b6cc4cdfaa948047ea9bf5a58481b9195ef0dacd57e80c00e1b63bd37d",
+   "exit_code": 0,
+   "elapsed_seconds": 3.478,
+   "passed": true,
+   "timed_out": false,
+   "stdout": {
+    "stdout_line_count": 1,
+    "first_line_preview": "{\"replay\":{\"sha256\":\"479408226f3611d9e5359e4f4a08228f648cad3d544c9609caa6933a0ebfd363\",\"all_fields_equal\":true,\"checks\":{\"wedge\":[47,21,8,33,18,8,3,4,1,9],\"algebra\":{\"bernstein_cells\":4,\"bernstein_min\":\"6518513/2560000000\"},\"filter\":{\"large\":[6,4,204456],\"small\":[8,4,8382418]},\"obstruction\":{\"excess",
+    "last_line_preview": "{\"replay\":{\"sha256\":\"479408226f3611d9e5359e4f4a08228f648cad3d544c9609caa6933a0ebfd363\",\"all_fields_equal\":true,\"checks\":{\"wedge\":[47,21,8,33,18,8,3,4,1,9],\"algebra\":{\"bernstein_cells\":4,\"bernstein_min\":\"6518513/2560000000\"},\"filter\":{\"large\":[6,4,204456],\"small\":[8,4,8382418]},\"obstruction\":{\"excess",
+    "json_line_count": 1,
+    "json_top_level_keys": [
+     [
+      "replay",
+      "PD",
+      "alpha0",
+      "filter",
+      "improved_filter",
+      "fake",
+      "window"
+     ]
+    ],
+    "notable_fields": {},
+    "key_verified_output_lines": []
+   },
+   "stderr_tail": ""
+  },
+  {
+   "script": "r5/w5_s1_rank4_check.py",
+   "description": "S1 rank4 anchor exact checks",
+   "present": true,
+   "sha256": "479408226f3611d9e5359e4f4a08228f648cad3d544c9609caa6933a0ebfd363",
+   "exit_code": 0,
+   "elapsed_seconds": 1.583,
+   "passed": true,
+   "timed_out": false,
+   "stdout": {
+    "stdout_line_count": 1,
+    "first_line_preview": "{\"wedge\":[47,21,8,33,18,8,3,4,1,9],\"algebra\":{\"bernstein_cells\":4,\"bernstein_min\":\"6518513/2560000000\"},\"filter\":{\"large\":[6,4,204456],\"small\":[8,4,8382418]},\"obstruction\":{\"excess\":\"-6*E**2 + 238690153*E/53301125 - 13596290043/1332528125000\",\"p\":\"8664/16325\",\"K4_lower\":\"1035336849613093/65300000000",
+    "last_line_preview": "{\"wedge\":[47,21,8,33,18,8,3,4,1,9],\"algebra\":{\"bernstein_cells\":4,\"bernstein_min\":\"6518513/2560000000\"},\"filter\":{\"large\":[6,4,204456],\"small\":[8,4,8382418]},\"obstruction\":{\"excess\":\"-6*E**2 + 238690153*E/53301125 - 13596290043/1332528125000\",\"p\":\"8664/16325\",\"K4_lower\":\"1035336849613093/65300000000",
+    "json_line_count": 1,
+    "json_top_level_keys": [
+     [
+      "wedge",
+      "algebra",
+      "filter",
+      "obstruction"
+     ]
+    ],
+    "notable_fields": {},
+    "key_verified_output_lines": []
+   },
+   "stderr_tail": ""
+  }
+ ],
+ "failures": [],
+ "scripts_sha256": {
+  "r2/s2r2_cone.py": "34c27664194d24839bb3938589bf43a69239ae112e22ba43f6c483c5080b6334",
+  "r3/chief_unequal_r3_redteam.py": "cb9027528fb0592841d84ce87a69c59a78ccb2339188f75026758253653428fc",
+  "r3/s1_unequal_r3_check.py": "f127579c61b8858f4fc424ad035b2c2987cac5acbf390d535c71aece124d39e7",
+  "r3/s2_rank4_check.py": "1c0df93171300eb4608ac848956338e7026350a3eb9120dc3ff2a010ff631ea3",
+  "r4/w4_chief_redteam_s1.py": "080d61eeb6eaf1c89b3c2bd52286a4b39657d47122c87a666d6f423f15dd20ad",
+  "r4/w4_chief_redteam_s2_edges.py": "9382b4d3cd3124d1795401324e0393a3c83b5823b8ab529fd771f00782faeffc",
+  "r4/w4_s1_b_branch_check.py": "8b42a9f7eea00bd3c755940a389d828ea50d8b81fa8860c725a0d38a64c18759",
+  "r4/w4_s2_edges_check.py": "983e884ba94e7f88d285a3c230ec54b5b61dd8108e735a2e884ec16a2229f5e4",
+  "r4/w4_s2_redteam_s1_b.py": "4f6a78969ad25a0743cc719c822dbef913d58b2e194f95f710c36164922070e4",
+  "r5/w5_chief_r4_redteam.py": "692a06a85fe60266a8a5f3f76f1f36cb6b75ba2e8e31b4ba2c32b5c3335f939f",
+  "r5/w5_chief_redteam_s1_r4.py": "783597b6cc4cdfaa948047ea9bf5a58481b9195ef0dacd57e80c00e1b63bd37d",
+  "r5/w5_s1_rank4_check.py": "479408226f3611d9e5359e4f4a08228f648cad3d544c9609caa6933a0ebfd363",
+  "verify_all_paper2.py": "fa0bc26c5003c765fa7df9e9115ff7c217c226e3787e93c42731d5428b424271"
+ },
+ "dependency_sha256": {
+  "r3/chief_unequal_r3_audit.json": "5468089c639cd8e0d08aba8b47c98af800f899138e89d7c21cd35687f19ee1cb",
+  "r3/s1_unequal_r3_attack.json": "85dabf01536c2c52f2b2138d7099a8b3e07ed86b21d80e094175cd0f5fc1111c",
+  "r3/s2_rank4_theory.json": "fc2410c2c8aaecdc7bc8345fe0f18c46808e878ebea62d24e6a2b999a6f8ba6c",
+  "r4/w4_chief_audit_s2_edges.json": "f8601f42a7a5feb451d566a7f9a136db09040f082b4fd6bdf99a3ac6c36731c6",
+  "r4/w4_chief_s1_audit_and_reduction.json": "b8074535b09ae53730d7f8a970e3beca853c32f43af21a6104c4cd6d6b7c3f18",
+  "r4/w4_s1_b_branch.json": "6a7ae2ed0f6ac3b487add8130eb0ff5b1378491a4805b88d16cc1fc8e6cfe42a",
+  "r4/w4_s2_audit_s1_b_branch.json": "ce0eb80b9d2fc4aefa02291dd0a2bdb10a0f9e678cee85757b14efc4308e9978",
+  "r4/w4_s2_c6_audit_and_edges.json": "e40187f85135d216da10e177c208404048687be1e16b9b8946dec99af261f6b8",
+  "r5/w5_s1_rank4_anchor.json": "31086042bf43aeeddf396eb058530700a5c9ce3ddef2879c0f2f787adea6c0d7"
+ },
+ "line_endings": {
+  "new_files_pure_lf": true,
+  "copied_verbatim_lf": [
+   "r3/chief_unequal_r3_audit.json",
+   "r3/s1_unequal_r3_attack.json",
+   "r3/s1_unequal_r3_check.py",
+   "r3/s2_rank4_check.py",
+   "r3/s2_rank4_theory.json",
+   "r4/w4_chief_audit_s2_edges.json",
+   "r4/w4_chief_s1_audit_and_reduction.json",
+   "r4/w4_s1_b_branch.json",
+   "r4/w4_s1_b_branch_check.py",
+   "r4/w4_s2_audit_s1_b_branch.json",
+   "r4/w4_s2_c6_audit_and_edges.json",
+   "r4/w4_s2_edges_check.py",
+   "r4/w4_s2_redteam_s1_b.py",
+   "r5/w5_s1_rank4_anchor.json",
+   "r5/w5_s1_rank4_check.py"
+  ],
+  "copied_verbatim_crlf": [
+   "r2/s2r2_cone.py",
+   "r3/chief_unequal_r3_redteam.py",
+   "r4/w4_chief_redteam_s1.py",
+   "r4/w4_chief_redteam_s2_edges.py",
+   "r5/w5_chief_r4_redteam.py",
+   "r5/w5_chief_redteam_s1_r4.py"
+  ],
+  "note": "Copied originals are byte-identical so embedded SHA-256 pins hold; six of them contain CRLF by construction and were not rewritten. The runner and manifest contain no carriage returns."
+ },
+ "notes": [
+  "Run python -B verify_all_paper2.py from inside verify/ for read-only verification; pass --write-manifest to refresh paper2_verify_manifest.json.",
+  "Original pinned files preserve exact line endings so embedded SHA-256 pins hold; this runner and manifest are pure LF.",
+  "Each verifier is executed with python -B from its own directory.",
+  "Exit code zero plus internal assertion/replay equality checks constitute the pass criterion; stdout carries the verified JSON output."
+ ]
+}

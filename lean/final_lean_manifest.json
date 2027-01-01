@@ -1,0 +1,103 @@
+{
+  "lean_version": "Lean 4.36.0 (commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9)",
+  "mathlib_revision": "fc4f59e5",
+  "file_count": 12,
+  "total_lines": 6899,
+  "total_bytes": 306589,
+  "pure_lf_all": true,
+  "dag_ok": true,
+  "static_guard": {
+    "ok": true,
+    "checked_files": 12,
+    "total_bytes": 306589,
+    "violations": []
+  },
+  "main_theorems": [
+    "RankThreeEndpoint.kyFan3_le_three_halves",
+    "RankThreeEndpoint.kyFan3_eq_three_halves_imp_bell_pt",
+    "RankThreeEndpoint.kyFan3_sharp_attainment",
+    "RankThreeEndpoint.rank_three_equal_deficit_absSep_iff_absPPT",
+    "RankThreeEndpoint.Lift.zero_deficit_classification",
+    "RankThreeEndpoint.projector_trace_le_kyFan3"
+  ],
+  "axioms_stdout": "'RankThreeEndpoint.kyFan3_le_three_halves' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RankThreeEndpoint.kyFan3_eq_three_halves_imp_bell_pt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RankThreeEndpoint.kyFan3_sharp_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RankThreeEndpoint.rank_three_equal_deficit_absSep_iff_absPPT' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'RankThreeEndpoint.Lift.zero_deficit_classification' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RankThreeEndpoint.projector_trace_le_kyFan3' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "axioms_allowed_only": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "files": [
+    {
+      "rel_path": "RankThreeEndpoint/BellRigidity.lean",
+      "lines": 549,
+      "bytes": 24873,
+      "sha256": "f5159bcc50f8a0966d708597512ae361c9c0c3f38f5d895ae0378d5d38fd34e7"
+    },
+    {
+      "rel_path": "RankThreeEndpoint/BellSharpness.lean",
+      "lines": 471,
+      "bytes": 21829,
+      "sha256": "819d808bc544989c89e97e668a8b5b60fe97024b0547dccfd45f103f6885b5e6"
+    },
+    {
+      "rel_path": "RankThreeEndpoint/Defs.lean",
+      "lines": 61,
+      "bytes": 2229,
+      "sha256": "253230dc3ee70debcdc5d7167c6488998e77cd3a80aee0ce72f9d7aa2dae49e9"
+    },
+    {
+      "rel_path": "RankThreeEndpoint/GeometricLift.lean",
+      "lines": 983,
+      "bytes": 42939,
+      "sha256": "2e6ef791085c949cb29687133040c9635f3b1f3a8316d5cf5bb77c50b9a52eb1"
+    },
+    {
+      "rel_path": "RankThreeEndpoint/IntervalCert27.lean",
+      "lines": 923,
+      "bytes": 40718,
+      "sha256": "538a464f665dbd3b13ad5a233c2be92e71cf6bfd3e792976b8bdf02eeaf8d4f2"
+    },
+    {
+      "rel_path": "RankThreeEndpoint/MainTheorem.lean",
+      "lines": 200,
+      "bytes": 9054,
+      "sha256": "dc9d8f2549bec88677ab8b26dcc4efc8a5d7a5042ea275f8763a23cf98d6d43a"
+    },
+    {
+      "rel_path": "RankThreeEndpoint/MomentLift.lean",
+      "lines": 1192,
+      "bytes": 53371,
+      "sha256": "006eb89a5b3a1d8b9ed039086bcdc652ed441e0c039ace020ee2832e727e3a99"
+    },
+    {
+      "rel_path": "RankThreeEndpoint/OperatorCore.lean",
+      "lines": 300,
+      "bytes": 13871,
+      "sha256": "510f6dde46e70656900341fb38092e72a60259bb9d67bf9a58de4fe74bf02368"
+    },
+    {
+      "rel_path": "RankThreeEndpoint/OrbitCore.lean",
+      "lines": 622,
+      "bytes": 27428,
+      "sha256": "6d12418d95a47c92ed73a9e8ee1c212446707456810790d35d09ad5fdff8aaa9"
+    },
+    {
+      "rel_path": "RankThreeEndpoint/SeparableDuality.lean",
+      "lines": 263,
+      "bytes": 12607,
+      "sha256": "958414074a4a3f09898d7f30db418aa4d3c7a2269eac517d80c8e2704cfacf85"
+    },
+    {
+      "rel_path": "RankThreeEndpoint/WedgeLift.lean",
+      "lines": 1271,
+      "bytes": 54679,
+      "sha256": "1a3b89f75e9da9e253de8ff3d5c487bf1843f0f1b380226a6316acde1f17451f"
+    },
+    {
+      "rel_path": "RankThreeEndpoint.lean",
+      "lines": 64,
+      "bytes": 2991,
+      "sha256": "332c01dc0900af9ccdae6f3f6ba39727a30991bd6349629eda03ba6515b68452"
+    }
+  ]
+}
